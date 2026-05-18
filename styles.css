@@ -10,6 +10,7 @@
   --coral: #cf5c42;
   --gold: #b8842b;
   --blue: #315f8f;
+  --green: #4e7145;
   --shadow: 0 20px 60px rgba(11, 18, 21, 0.14);
 }
 
@@ -253,7 +254,7 @@ h1 {
 
 .feature-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -283,6 +284,10 @@ h1 {
 
 .feature-card.ai {
   border-top: 7px solid var(--blue);
+}
+
+.feature-card.ecommerce {
+  border-top: 7px solid var(--green);
 }
 
 .feature-index {
@@ -446,7 +451,10 @@ h1 {
     font-size: 2.3rem;
   }
 
-  .feature-grid,
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .method,
   .legal-grid {
     grid-template-columns: 1fr;
@@ -459,6 +467,12 @@ h1 {
   .signal {
     align-items: flex-start;
     flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
   }
 }
 
